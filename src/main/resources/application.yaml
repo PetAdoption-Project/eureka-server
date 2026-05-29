@@ -4,11 +4,10 @@ server:
 spring:
   application:
     name: eureka-server
-  gpa:
 
 eureka:
   instance:
-    hostname: localhost
+    hostname: ${EUREKA_HOSTNAME:localhost}
   client:
     registerWithEureka: false
     fetchRegistry: false
